@@ -1,4 +1,4 @@
-### Summary
+## Summary
 project title: AI POWERED CONTACT CENTER INTELLIGENCE ASSISTANT 
 1.My Idea in a Nutshell
 The AI-Powered Contact Center Intelligence Assistant is a solution that analyzes customer interactions across calls, emails, chat, and CRM systems. It provides real-time agent guidance, automatic call summarization, sentiment analysis, and next-best-action recommendations to improve customer satisfaction and sales conversion.
